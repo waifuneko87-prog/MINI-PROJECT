@@ -8,7 +8,7 @@ and survive increasingly difficult waves.
 
 ## 🎮 Play Online
 
-[Play NEON STRIKE](https://waifuneko87.github.io/neon-strike/)
+[Play NEON STRIKE](https://waifuneko87.github.io/MINI-PROJECT/)
 
 ## ✨ Features
 
